@@ -21,7 +21,7 @@ gem "rubocop-minitest", "~> 0.35" # Automatic Minitest code style checking. [htt
 gem "rubocop-performance", "~> 1.21" # Automatic checking of performance optimizations in Ruby. [https://github.com/rubocop/rubocop-performance/]
 gem "rubocop-rake", "~> 0.6" # Automatic Rake code style checking. [https://github.com/rubocop/rubocop-rake]
 
-gem "webmock", "~> 3.23" # WebMock allows stubbing HTTP requests and setting expectations on HTTP requests. [https://github.com/bblimke/webmock]
+gem "webmock", "~> 4.0" # WebMock allows stubbing HTTP requests and setting expectations on HTTP requests. [https://github.com/bblimke/webmock]
 
 # Rails is an optional dependency of the gem. It is only required to develop and
 #   test the Rails-specific parts of the gem (the engine, its models, and its
